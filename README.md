@@ -22,3 +22,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 The image is a 1024×1024 PNG, under 1 MiB, generated for this entry.
+`main.ts` also verifies the copied file is a whole PNG within the 1 MiB
+limit before it exits.

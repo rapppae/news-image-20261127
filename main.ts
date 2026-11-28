@@ -2,7 +2,7 @@
 // The program is deliberately simple: it copies the image this repository
 // holds (entry.png, generated for this entry) into the output directory.
 // It uses only the Node standard library and needs no network.
-import { copyFileSync, existsSync, mkdirSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -18,4 +18,15 @@ if (!existsSync(source)) {
 
 const target = join(outDir, "entry.png");
 copyFileSync(source, target);
-console.log(`wrote ${target}`);
+
+// Verify what was written: a whole PNG within the competition's limits.
+const bytes = readFileSync(target);
+const pngSignature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+if (!bytes.subarray(0, 8).equals(pngSignature)) {
+  throw new Error(`${target} is not a PNG file`);
+}
+const size = statSync(target).size;
+if (size > 1048576) {
+  throw new Error(`${target} is ${size} bytes, over the 1 MiB limit`);
+}
+console.log(`wrote ${target} (${size} bytes, PNG)`);
