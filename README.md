@@ -8,9 +8,9 @@ and oil near $98, Russia's 155-drone attack on Ukraine, Thanksgiving storms
 cutting US power, Congo's Ebola outbreak passing 12,000 cases, and New
 Zealand's deadlocked parliament.
 
-![news-image-20261127](https://make.fun/bounty/news-image-20261127/news-image-20261127.svg)
-![rank](https://make.fun/bounty/news-image-20261127/rank.svg)
-![reward](https://make.fun/bounty/news-image-20261127/reward.svg)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/rapppae/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/rapppae/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 ## How it runs
 
