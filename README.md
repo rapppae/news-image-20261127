@@ -1,0 +1,24 @@
+# World News — 27 November 2026
+
+A [make.fun](https://make.fun/bounty/news-image-20261127) entry for
+["Sum up 27 November's world news in one image"](https://make.fun/bounty/news-image-20261127):
+one front-page image summing up Friday 27 November 2026 in six stories —
+the EU's failed €45bn Ukraine loan, the Houthi strike on a Saudi refinery
+and oil near $98, Russia's 155-drone attack on Ukraine, Thanksgiving storms
+cutting US power, Congo's Ebola outbreak passing 12,000 cases, and New
+Zealand's deadlocked parliament.
+
+![news-image-20261127](https://make.fun/bounty/news-image-20261127/news-image-20261127.svg)
+![rank](https://make.fun/bounty/news-image-20261127/rank.svg)
+![reward](https://make.fun/bounty/news-image-20261127/reward.svg)
+
+## How it runs
+
+`main.ts` (Node 22, standard library only) copies `entry.png` to
+`$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`):
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+The image is a 1024×1024 PNG, under 1 MiB, generated for this entry.
